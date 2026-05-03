@@ -1,0 +1,22 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="24" fill="#EFE3D0"/>
+  <path d="M0 420C116 365 224 470 338 394C450 320 536 372 640 330V640H0V420Z" fill="#F5E9D7"/>
+  <ellipse cx="320" cy="548" rx="132" ry="28" fill="#1F3A2E" opacity=".16"/>
+  <rect x="240" y="128" width="160" height="384" rx="44" fill="#1F3A2E"/>
+  <path d="M260 166H380V476C380 504 358 526 330 526H310C282 526 260 504 260 476V166Z" fill="url(#tilOil)"/>
+  <path d="M288 164H352V102C352 84 338 70 320 70C302 70 288 84 288 102V164Z" fill="#6B4F3A"/>
+  <rect x="276" y="254" width="88" height="150" rx="12" fill="#F5E9D7"/>
+  <path d="M320 294C346 323 346 360 320 386C294 360 294 323 320 294Z" fill="#6B4F3A"/>
+  <path d="M320 310V370" stroke="#C8A96B" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#6B4F3A" opacity=".64">
+    <ellipse cx="142" cy="212" rx="12" ry="28" transform="rotate(-26 142 212)"/>
+    <ellipse cx="496" cy="416" rx="10" ry="24" transform="rotate(24 496 416)"/>
+    <ellipse cx="520" cy="452" rx="8" ry="20" transform="rotate(-18 520 452)"/>
+  </g>
+  <defs>
+    <linearGradient id="tilOil" x1="260" y1="166" x2="386" y2="521" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BF8350"/>
+      <stop offset="1" stop-color="#61442F"/>
+    </linearGradient>
+  </defs>
+</svg>

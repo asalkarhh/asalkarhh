@@ -1,0 +1,25 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="24" fill="#F5E9D7"/>
+  <circle cx="148" cy="152" r="92" fill="#1F3A2E" opacity=".08"/>
+  <ellipse cx="320" cy="548" rx="132" ry="28" fill="#1F3A2E" opacity=".16"/>
+  <rect x="240" y="128" width="160" height="384" rx="44" fill="#1F3A2E"/>
+  <path d="M260 166H380V476C380 504 358 526 330 526H310C282 526 260 504 260 476V166Z" fill="url(#cocoOil)"/>
+  <path d="M288 164H352V102C352 84 338 70 320 70C302 70 288 84 288 102V164Z" fill="#6B4F3A"/>
+  <rect x="276" y="254" width="88" height="150" rx="12" fill="#FFF9ED"/>
+  <circle cx="320" cy="332" r="34" fill="#6B4F3A"/>
+  <circle cx="320" cy="332" r="22" fill="#F5E9D7"/>
+  <circle cx="312" cy="326" r="4" fill="#6B4F3A"/>
+  <circle cx="329" cy="326" r="4" fill="#6B4F3A"/>
+  <circle cx="320" cy="342" r="4" fill="#6B4F3A"/>
+  <path d="M292 446C310 456 334 456 352 446" stroke="#F5E9D7" stroke-width="9" stroke-linecap="round" opacity=".6"/>
+  <g fill="#6B4F3A" opacity=".26">
+    <circle cx="500" cy="212" r="40"/>
+    <circle cx="500" cy="212" r="26" fill="#F5E9D7"/>
+  </g>
+  <defs>
+    <linearGradient id="cocoOil" x1="260" y1="166" x2="386" y2="521" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF5CF"/>
+      <stop offset="1" stop-color="#D3B16B"/>
+    </linearGradient>
+  </defs>
+</svg>

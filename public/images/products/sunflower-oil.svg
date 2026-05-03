@@ -1,0 +1,22 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="24" fill="#F5E9D7"/>
+  <path d="M68 454C148 390 228 464 320 408C410 352 484 368 572 432V640H68V454Z" fill="#EFE3D0"/>
+  <ellipse cx="320" cy="548" rx="132" ry="28" fill="#1F3A2E" opacity=".16"/>
+  <rect x="240" y="128" width="160" height="384" rx="44" fill="#1F3A2E"/>
+  <path d="M260 166H380V476C380 504 358 526 330 526H310C282 526 260 504 260 476V166Z" fill="url(#sunOil)"/>
+  <path d="M288 164H352V102C352 84 338 70 320 70C302 70 288 84 288 102V164Z" fill="#1F3A2E"/>
+  <rect x="276" y="254" width="88" height="150" rx="12" fill="#FFF8EA"/>
+  <circle cx="320" cy="329" r="27" fill="#C8A96B"/>
+  <path d="M320 286V372M277 329H363M290 299L350 359M350 299L290 359" stroke="#1F3A2E" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#C8A96B" opacity=".72">
+    <circle cx="156" cy="178" r="15"/>
+    <circle cx="502" cy="186" r="10"/>
+    <circle cx="520" cy="230" r="7"/>
+  </g>
+  <defs>
+    <linearGradient id="sunOil" x1="260" y1="166" x2="383" y2="526" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0C85E"/>
+      <stop offset="1" stop-color="#B9822F"/>
+    </linearGradient>
+  </defs>
+</svg>

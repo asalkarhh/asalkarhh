@@ -1,0 +1,24 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="24" fill="#EFE3D0"/>
+  <circle cx="172" cy="146" r="72" fill="#C8A96B" opacity=".22"/>
+  <circle cx="510" cy="446" r="96" fill="#1F3A2E" opacity=".08"/>
+  <ellipse cx="320" cy="548" rx="132" ry="28" fill="#1F3A2E" opacity=".16"/>
+  <rect x="242" y="128" width="156" height="384" rx="42" fill="#6B4F3A"/>
+  <path d="M260 166H380V476C380 504 358 526 330 526H310C282 526 260 504 260 476V166Z" fill="url(#oil)"/>
+  <path d="M288 164H352V102C352 84 338 70 320 70C302 70 288 84 288 102V164Z" fill="#1F3A2E"/>
+  <rect x="276" y="256" width="88" height="148" rx="12" fill="#F5E9D7"/>
+  <rect x="291" y="282" width="58" height="10" rx="5" fill="#1F3A2E"/>
+  <path d="M320 312C350 343 350 374 320 394C290 374 290 343 320 312Z" fill="#C8A96B"/>
+  <path d="M287 446C305 456 335 456 353 446" stroke="#F5E9D7" stroke-width="9" stroke-linecap="round" opacity=".6"/>
+  <g fill="#6B4F3A" opacity=".75">
+    <ellipse cx="136" cy="424" rx="28" ry="18" transform="rotate(-22 136 424)"/>
+    <ellipse cx="486" cy="214" rx="24" ry="15" transform="rotate(28 486 214)"/>
+    <ellipse cx="502" cy="256" rx="18" ry="12" transform="rotate(-18 502 256)"/>
+  </g>
+  <defs>
+    <linearGradient id="oil" x1="260" y1="166" x2="386" y2="521" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9AA65"/>
+      <stop offset="1" stop-color="#9A6338"/>
+    </linearGradient>
+  </defs>
+</svg>
