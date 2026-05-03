@@ -154,24 +154,36 @@ src/utils/email.ts
 
 This is a frontend-only project, so email delivery needs a frontend-friendly service. The project is wired for EmailJS using public browser configuration.
 
-Create a `.env` file from `.env.example`:
+Create a local env file from `.env.example`:
 
 ```bash
-cp .env.example .env
+cp .env.example .env.local
 ```
 
-Then add your EmailJS values:
+On Windows PowerShell:
 
 ```text
+Copy-Item .env.example .env.local
+```
+
+Then add your real EmailJS values:
+
+```text
+VITE_BUSINESS_EMAIL=asalkarhh@gmail.com
 VITE_EMAILJS_SERVICE_ID=your_emailjs_service_id
 VITE_EMAILJS_TEMPLATE_ID=your_emailjs_template_id
 VITE_EMAILJS_PUBLIC_KEY=your_emailjs_public_key
 ```
 
+Important: restart `npm run dev` after changing env values. For production, run `npm run build` again and redeploy because Vite embeds these values into the built files.
+
 The EmailJS template should include these variables:
 
 - `to_email`
+- `to_name`
 - `business_email`
+- `from_name`
+- `order_subject`
 - `customer_name`
 - `customer_mobile`
 - `customer_address`
@@ -192,6 +204,23 @@ Recommended EmailJS recipient:
 ```text
 {{to_email}}
 ```
+
+Recommended EmailJS template settings:
+
+```text
+To Email: {{to_email}}
+To Name: {{to_name}}
+From Name: Asalkar Website
+Subject: {{order_subject}}
+```
+
+Minimum EmailJS dashboard configuration:
+
+1. Create/connect an EmailJS email service for the Gmail account that should send notifications.
+2. Create an EmailJS template with the variables listed above.
+3. Put `{{to_email}}` in the template's "To Email" field, or hard-code `asalkarhh@gmail.com`.
+4. Copy the EmailJS Service ID, Template ID, and Public Key into `.env.local`.
+5. Restart the dev server, rebuild, and redeploy.
 
 Frontend limitation: EmailJS public IDs are visible in browser builds. This is normal for EmailJS public configuration, but a production store should eventually send order emails from a backend or serverless function.
 

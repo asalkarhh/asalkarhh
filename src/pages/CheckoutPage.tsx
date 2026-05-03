@@ -15,7 +15,7 @@ import { OilBottleIllustration } from '../components/visuals/OilBottleIllustrati
 import { SeedPatternBackground } from '../components/visuals/SeedPatternBackground';
 import { useCart } from '../context/CartContext';
 import type { CheckoutForm } from '../types/checkout';
-import { sendOrderEmail } from '../utils/email';
+import { EmailJsConfigurationError, sendOrderEmail } from '../utils/email';
 import { getOrderDateTime } from '../utils/order';
 import { buildOrderMessage, createWhatsAppUrl } from '../utils/whatsapp';
 
@@ -129,7 +129,9 @@ export function CheckoutPage() {
       console.error('Order email failed:', error);
       setSubmitStatus('email-failed');
       setStatusMessage(
-        'Email could not be sent. You can still place the order on WhatsApp.',
+        error instanceof EmailJsConfigurationError
+          ? 'Email service is not configured yet. You can still place the order on WhatsApp.'
+          : 'Email could not be sent. You can still place the order on WhatsApp.',
       );
     }
   };

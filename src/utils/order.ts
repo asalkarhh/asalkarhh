@@ -3,7 +3,11 @@ import type { CheckoutForm } from '../types/checkout';
 import type { OrderSummary } from '../types/order';
 import { formatCurrency } from './format';
 
-export const BUSINESS_EMAIL = 'asalkarhh@gmail.com';
+const configuredBusinessEmail = (
+  import.meta.env.VITE_BUSINESS_EMAIL as string | undefined
+)?.trim();
+
+export const BUSINESS_EMAIL = configuredBusinessEmail || 'asalkarhh@gmail.com';
 
 export const getOrderDateTime = () =>
   `${new Intl.DateTimeFormat('en-IN', {
